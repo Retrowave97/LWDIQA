@@ -1,6 +1,6 @@
-# LWD_M: Full-Reference Image Quality Assessment
+# Image Quality Assessment: Exploring Joint Perceptual Sensitivity via a Dual-branch Framework
 
-LWD_M is a full-reference image quality assessment (FR-IQA) model that compares a distorted image with its reference image. It uses a dual-branch architecture:
+We proposed a full-reference image quality assessment (FR-IQA) model that compares a distorted image with its reference image. It uses a dual-branch architecture:
 
 - A Lance-Williams distance branch with feature-adaptive gradient weighting to capture perceptually important local differences.
 - A multi-scale feature-relation branch that compares similarity matrices within and across feature windows.
