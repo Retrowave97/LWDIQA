@@ -1,4 +1,4 @@
-# Image Quality Assessment: Exploring Joint Perceptual Sensitivity via a Dual-branch Framework
+# Image Quality Assessment via Joint Modeling of Perceptual Sensitivity in a Dual-Branch Framework for Broadcast Applications
 
 We proposed a full-reference image quality assessment (FR-IQA) model that compares a distorted image with its reference image. It uses a dual-branch architecture:
 
